@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Serializer", "Serializer\Serializer.csproj", "{F9E0CD95-E4D8-40E9-BAC8-14FDD82B4781}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SerializerValidator", "SerializerValidator\SerializerValidator.csproj", "{8C5A72A2-66E7-4C0D-8236-443896D6D6FD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9E0CD95-E4D8-40E9-BAC8-14FDD82B4781}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9E0CD95-E4D8-40E9-BAC8-14FDD82B4781}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9E0CD95-E4D8-40E9-BAC8-14FDD82B4781}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9E0CD95-E4D8-40E9-BAC8-14FDD82B4781}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8C5A72A2-66E7-4C0D-8236-443896D6D6FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C5A72A2-66E7-4C0D-8236-443896D6D6FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C5A72A2-66E7-4C0D-8236-443896D6D6FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C5A72A2-66E7-4C0D-8236-443896D6D6FD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6A53977B-5EF7-4FB9-8A02-3901528EED37}
+	EndGlobalSection
+EndGlobal
